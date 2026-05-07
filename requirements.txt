@@ -1,0 +1,9 @@
+pandas
+requests
+beautifulsoup4
+sqlalchemy
+pymysql
+python-dotenv
+functions-framework
+pytz
+lat-lon-parser
